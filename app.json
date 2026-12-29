@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "TutorHub",
+    "slug": "tutorhub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F4F6FA",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F2748"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F2748",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.joshua20.tutorhub"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow TutorHub to read your photos so you can set a profile picture.",
+          "cameraPermission": "Allow TutorHub to use your camera so you can take a profile picture.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow TutorHub to use your location to check in at the tutoring room."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#0F2748"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "97f2c4d9-921c-456a-b36f-a7c965875349"
+      }
+    }
+  }
+}
